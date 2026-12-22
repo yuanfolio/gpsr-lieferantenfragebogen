@@ -44,10 +44,12 @@ Hintergrund zum Einsatz des Fragebogens: [Ratgeber Lieferantenfragebogen China](
 
 ## Lizenz
 
-Inhalte lizenziert unter Creative Commons Namensnennung 4.0 International (CC BY 4.0), siehe [LICENSE.md](LICENSE.md).
+Inhalte lizenziert unter Creative Commons Namensnennung 4.0 International (CC BY 4.0), siehe [LICENSE](LICENSE) (vollständiger Lizenztext) und [LICENSE.md](LICENSE.md) (Hinweise).
 Vorgeschlagene Namensnennung: „GPSR-Lieferantenfragebogen von YuanFolio (yuanfolio.com), CC BY 4.0“.
 
-Hinweise und Korrekturen: info@yuanfolio.com oder als Issue in diesem Repository.
+Hinweise und Korrekturen: info@yuanfolio.com
+
+Impressum: <https://yuanfolio.com/impressum.html>
 
 ## English
 
@@ -56,4 +58,4 @@ information and evidence on product safety under the EU General Product Safety R
 one questionnaire per model, ideally before ordering. `questionnaire-en.md` and the files in `downloads/` are the
 English version to send to suppliers; `fragebogen-de.md` is the German version with notes for the buyer. The
 questionnaire does not replace laboratory testing or legal advice. Licensed under CC BY 4.0; attribution:
-"YuanFolio (yuanfolio.com)".
+"YuanFolio (yuanfolio.com)". Legal notice (Impressum): <https://yuanfolio.com/impressum.html>
