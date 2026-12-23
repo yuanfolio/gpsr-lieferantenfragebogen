@@ -15,6 +15,8 @@ eine Bestätigung. Die Fragenummern sind in der deutschen und der englischen Fas
 |---|---|
 | `fragebogen-de.md` | Deutsche Fassung mit Hinweisen für Händler (vor dem Versand entfernen) und dem Fragebogen |
 | `questionnaire-en.md` | Englische Versandfassung für Lieferanten, ohne Händlerhinweise |
+| `downloads/lieferantenfragebogen-de-en.pdf` | Deutsche und englische Fassung in einer Datei als PDF (mit Hinweisen für Händler) |
+| `downloads/lieferantenfragebogen-de-en.docx` | Deutsche und englische Fassung in einer Datei als DOCX |
 | `downloads/supplier-questionnaire-en.pdf` | Englische Versandfassung als PDF |
 | `downloads/supplier-questionnaire-en.docx` | Englische Versandfassung als DOCX zum Ausfüllen |
 | `LICENSE.md` | Lizenzhinweis (CC BY 4.0) |
