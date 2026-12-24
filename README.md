@@ -61,3 +61,7 @@ one questionnaire per model, ideally before ordering. `questionnaire-en.md` and 
 English version to send to suppliers; `fragebogen-de.md` is the German version with notes for the buyer. The
 questionnaire does not replace laboratory testing or legal advice. Licensed under CC BY 4.0; attribution:
 "YuanFolio (yuanfolio.com)". Legal notice (Impressum): <https://yuanfolio.com/impressum.html>
+
+---
+
+© 2026 YuanFolio · [yuanfolio.com](https://yuanfolio.com)

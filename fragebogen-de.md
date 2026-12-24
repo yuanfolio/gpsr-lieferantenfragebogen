@@ -1,6 +1,6 @@
 # Lieferantenfragebogen Produktsicherheit (deutsche Fassung)
 
-Stand: 2026-12-22
+Stand: 2026-12-24
 
 > Allgemeine Vorlage ohne Prüfung Ihres Produkts. Sie ersetzt keine Prüfung durch ein Labor und keine Rechtsberatung. Die Verantwortung für Risikoanalyse und Sicherheitsinformationen liegt beim Hersteller bzw. Einführer.
 
@@ -44,7 +44,7 @@ zutrifft, schreiben Sie „nicht zutreffend“.
 | 1.1 | Vollständiger Firmenname (Englisch und Chinesisch) | |
 | 1.2 | Anschrift (Straße, Stadt, Provinz, Postleitzahl, Land) | |
 | 1.3 | Unified Social Credit Code (统一社会信用代码) | |
-| 1.4 | Welche Rolle hat Ihr Unternehmen bei diesem Produkt? Bitte alles Zutreffende nennen: (a) Fabrik, die das Produkt selbst fertigt; (b) Handelsunternehmen ohne eigene Fertigung; (c) Hersteller im rechtlichen Sinn, also das Unternehmen, das das Produkt herstellt oder herstellen lässt und unter eigenem Namen oder eigener Marke vermarktet. Wenn Sie nicht selbst fertigen: Name und Anschrift der Fabrik. Wenn ein anderes Unternehmen (c) ist: Name und Anschrift dieses Unternehmens. | a / b / c; Fabrik: ; Hersteller: |
+| 1.4 | Welche Rolle hat Ihr Unternehmen bei diesem Produkt? Bitte alles Zutreffende nennen: (a) Fabrik, die das Produkt selbst fertigt; (b) Handelsunternehmen ohne eigene Fertigung; (c) Hersteller im rechtlichen Sinn, also das Unternehmen, das das Produkt herstellt oder herstellen lässt und unter eigenem Namen oder eigener Marke vermarktet. Wenn Sie nicht selbst fertigen: Name und Anschrift der Fabrik. Wenn ein anderes Unternehmen (c) ist: Name, Postanschrift und elektronische Kontaktadresse dieses Unternehmens. Soweit bekannt und nicht wir selbst: Wer ist für dieses Modell und diesen Lieferweg der Einführer in der EU? Wer ist die verantwortliche Person in der EU (Art. 16 der Verordnung)? Bitte jeweils Name, Postanschrift, elektronische Adresse und Nachweis (z. B. Foto des Etiketts, schriftlicher Auftrag). | a / b / c; Fabrik: ; Hersteller: ; Einführer EU: ; verantwortliche Person EU: |
 | 1.5 | Ansprechpartner für Produktsicherheit: Name, Funktion, E-Mail, Telefon. Zusätzlich: eine dauerhaft erreichbare elektronische Kontaktadresse Ihres Unternehmens für Fragen zu diesem Produkt (z. B. eine betreute Firmen-E-Mail-Adresse, nicht nur ein persönliches Konto) | |
 | 1.6 | Website | |
 
@@ -146,4 +146,4 @@ Die Angaben sind nach unserem besten Wissen richtig und vollständig.
 
 ---
 
-YuanFolio · yuanfolio.com · Lizenz: CC BY 4.0 (siehe LICENSE.md)
+© 2026 YuanFolio · [yuanfolio.com](https://yuanfolio.com) · Lizenz: CC BY 4.0 (siehe [LICENSE.md](LICENSE.md))

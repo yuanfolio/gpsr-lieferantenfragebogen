@@ -1,6 +1,6 @@
 # Supplier Questionnaire: Product Safety
 
-Stand / Last revised: 2026-12-22
+Stand / Last revised: 2026-12-24
 
 Dear Sir or Madam,
 
@@ -20,7 +20,7 @@ One questionnaire is for **one model** only.
 | 1.1 | Full company name (in English and in Chinese) | |
 | 1.2 | Address (street, city, province, postal code, country) | |
 | 1.3 | Unified Social Credit Code (统一社会信用代码) | |
-| 1.4 | What is your company's role for this product? Please name all that apply: (a) factory that makes the product itself; (b) trading company without its own production; (c) manufacturer in the legal sense, meaning the company that makes the product or has it made and markets it under its own name or trademark. If you do not make the product yourself: name and address of the factory. If another company is (c): name and address of that company. | a / b / c; factory: ; manufacturer: |
+| 1.4 | What is your company's role for this product? Please name all that apply: (a) factory that makes the product itself; (b) trading company without its own production; (c) manufacturer in the legal sense, meaning the company that makes the product or has it made and markets it under its own name or trademark. If you do not make the product yourself: name and address of the factory. If another company is (c): name, postal address and electronic contact address of that company. If known and if it is not us: who is the importer in the EU for this model and this delivery route? Who is the responsible person in the EU (Art. 16 of the Regulation)? For each, please state name, postal address, electronic address and evidence (for example a photo of the label, written mandate). | a / b / c; factory: ; manufacturer: ; EU importer: ; EU responsible person: |
 | 1.5 | Contact person for product safety: name, position, e-mail, phone. In addition: a permanently reachable electronic contact address of your company for questions about this product (for example a monitored company e-mail address, not only a personal account) | |
 | 1.6 | Website | |
 
@@ -121,3 +121,7 @@ The information above is correct and complete to the best of our knowledge.
 | Signature / company stamp | |
 
 Thank you for your help.
+
+---
+
+© 2026 YuanFolio · [yuanfolio.com](https://yuanfolio.com) · Licence: CC BY 4.0 (see [LICENSE.md](LICENSE.md))
